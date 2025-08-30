@@ -1,0 +1,207 @@
+body {
+  font-family: 'Poppins', sans-serif;
+  margin: 0 15px;
+  
+}
+h1 {
+  font-family: 'Poppins', sans-serif;
+  font-weight: 300; 
+}
+
+h2 {
+  font-family: 'Poppins', sans-serif;
+  font-weight: 400; 
+  font-size: 35px;
+  margin-bottom: 0;
+}
+
+.header{
+    text-align: center;
+    margin-bottom: 50px;
+}
+#first{
+    font-size: 30px;
+    font-weight: 200;
+    font-family: 'Poppins';
+    margin-bottom: 0;
+    margin-top: 45px;
+}
+#second{
+    font-size: 30px;
+    font-weight: 400;
+    font-family: 'Poppins';
+    margin-top: 0;
+}
+#third{
+    font-size: 17px;
+    font-weight: 300;
+    font-family: 'Poppins';
+}
+.flexContainer{
+  height: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 1.3rem;       
+}
+.supervisor, .team-builder, .karma, .calculator{
+    box-sizing: border-box;
+    overflow: hidden;
+    position: relative;
+    padding: 20px;
+    height: 300px;
+    border-top: 7px solid hsl(180, 62%, 55%);
+    background-color: #f0f4f8;
+    border-radius: 4px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    margin-bottom: px;
+    margin: 20px 20px;
+    
+}
+.karma{
+    border-top: 7px solid hsl(34, 97%, 64%);
+}
+.team-builder{
+    border-top: 7px solid hsl(0, 78%, 62%);
+}
+.calculator{
+    border-top: 7px solid hsl(212, 86%, 64%);
+}
+.supervisor-text, .team-builder-text, .karma-text, .calculator-text{
+    text-align: left;
+}
+.supervisor h2 ,.team-builder h2, .karma h2, .calculator h2{
+  font-family: 'Poppins', sans-serif;
+  font-weight: 700;
+  margin-bottom: 10px;
+}
+
+.supervisor p, .team-builder p, .karma p, .calculator p{
+  font-family: 'Poppins', sans-serif;
+  font-weight: 300;
+  margin: 0;
+}
+.img-supervisor, .img-team-builder,.img-karma,.img-calculator{
+    position: absolute;
+    bottom: 20px;
+    right: 20px;
+    width: 60px;
+    height: 60px;
+}
+footer{
+    text-align: center;
+    margin-bottom: 0;
+}
+
+
+
+/* 
+ .card-container {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 20px;
+  padding: 20px;
+} */
+@media (min-width: 800px) {
+    body,html{
+        box-sizing: border-box;
+        
+    }
+  .flexContainer {
+     flex-direction: row;
+     height: auto;
+     display: flex;
+     justify-content: center;
+     align-items: center;
+     overflow: hidden;
+  }
+  .second{
+    display: flex;
+    height: auto;
+    flex-direction: column;
+    gap: 40px;
+    justify-content: center;
+    align-items: center;
+  
+  }
+  .first{
+    display: flex;
+    height: auto;
+    justify-content: center;
+    align-items: center;
+  }
+  .third{
+    display: flex;
+    height: auto;
+    justify-content: center;
+    align-items: center;
+  }
+  .supervisor, .team-builder, .karma, .calculator{
+    width: 300px;
+    height: 180px;
+    padding: 10px;
+  }
+  .supervisor h2 ,.team-builder h2, .karma h2, .calculator h2{
+  font-family: 'Poppins', sans-serif;
+  font-weight: 700;
+  margin-bottom: 10px;
+  margin-top: 10px;
+  font-size: 1.3rem;
+}
+.supervisor p, .team-builder p, .karma p, .calculator p{
+  font-family: 'Poppins', sans-serif;
+  font-weight: 200;
+  font-size: 0.8rem;
+  margin: 0;
+}
+.img-supervisor, .img-team-builder,.img-karma,.img-calculator{
+    position: absolute;
+    bottom: 20px;
+    right: 20px;
+    width: 40px;
+    height: 40px;
+}
+#first{
+    font-size: 20px;
+    font-weight: 200;
+    font-family: 'Poppins';
+    margin-bottom: 0;
+    margin-top: 30px;
+}
+#second{
+    font-size: 20px;
+    font-weight: 600;
+    font-family: 'Poppins';
+    margin-top: 0;
+}
+#third{
+    font-size: 13px;
+    font-weight: 300;
+    font-family: 'Poppins';
+}
+.header{
+    text-align: center;
+    margin-bottom: 35px;
+    width: 400px;
+    margin-right: auto;
+    margin-left: auto;
+}
+
+  /* .supervisor {
+    grid-area: supervisor;
+  }
+
+  .team-builder {
+    grid-area: team-builder;
+  }
+
+  .karma {
+    grid-area: karma;
+  }
+
+  .calculator {
+    grid-area: calculator;
+  } */
+} 
